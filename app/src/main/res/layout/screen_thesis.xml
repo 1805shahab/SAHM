@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:paddingBottom="38dp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="16dp"
+        android:paddingBottom="22dp">
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_back"
+            android:contentDescription="back"
+            android:padding="2dp"
+            android:tag="back"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground" />
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Thesis"
+            android:textSize="18sp"
+            android:textColor="@color/ink"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginStart="14dp"
+            android:layout_weight="1" />
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_share"
+            android:contentDescription="share"
+            android:padding="2dp"
+            android:tag="thesis"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+        <TextView
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:text="AR"
+            android:textSize="15sp"
+            android:textColor="@color/ink"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:background="@drawable/avatar_blue" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="12dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ali Raza ◉"
+                android:textSize="15sp"
+                android:textColor="@color/ink"
+                android:fontFamily="sans-serif-medium" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@aliraza · 2,430 followers"
+                android:textSize="11sp"
+                android:textColor="@color/muted"
+                android:fontFamily="sans-serif" />
+        </LinearLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Follow"
+            android:textSize="13sp"
+            android:textColor="@color/ink"
+            android:fontFamily="sans-serif"
+            android:padding="12dp"
+            android:background="@drawable/primary"
+            android:tag="investor"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground" />
+    </LinearLayout>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Meezan: spreads peak, but deposits keep compounding"
+        android:textSize="23sp"
+        android:textColor="@color/ink"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginTop="20dp" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bullish   Published 9 Nov · 6 min read · Public"
+        android:textSize="11sp"
+        android:textColor="@color/green"
+        android:fontFamily="sans-serif"
+        android:layout_marginTop="18dp" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:tag="stock"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackground"
+        android:layout_marginTop="20dp">
+        <TextView
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:text="ME"
+            android:textSize="15sp"
+            android:textColor="@color/ink"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:background="@drawable/avatar_green" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="12dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MEBL"
+                android:textSize="14sp"
+                android:textColor="@color/ink"
+                android:fontFamily="sans-serif-medium" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Meezan Bank"
+                android:textSize="12sp"
+                android:textColor="@color/muted"
+                android:fontFamily="sans-serif"
+                android:maxLines="1"
+                android:ellipsize="end" />
+        </LinearLayout>
+        <ImageView
+            android:layout_width="58dp"
+            android:layout_height="28dp"
+            android:src="@drawable/sparkline"
+            android:contentDescription="Static price trend" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="10dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rs 342.15"
+                android:textSize="14sp"
+                android:textColor="@color/ink"
+                android:fontFamily="monospace" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+2.41%"
+                android:textSize="12sp"
+                android:textColor="@color/green"
+                android:fontFamily="sans-serif"
+                android:layout_gravity="end" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/card"
+        android:padding="16dp"
+        android:layout_marginBottom="14dp"
+        android:layout_marginTop="16dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Target                  Horizon                Upside"
+            android:textSize="12sp"
+            android:textColor="@color/muted"
+            android:fontFamily="sans-serif" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rs 380              12 months            +11.1%"
+            android:textSize="13sp"
+            android:textColor="@color/ink"
+            android:fontFamily="monospace" />
+    </LinearLayout>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Even with the policy rate easing from its peak, Meezan’s current-account mix keeps its cost of funds the lowest in the sector. Deposits grew 19% this year while the ADR stayed comfortable."
+        android:textSize="16sp"
+        android:textColor="@color/muted"
+        android:fontFamily="sans-serif"
+        android:lineSpacingExtra="5dp" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/card"
+        android:padding="16dp"
+        android:layout_marginBottom="14dp">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="170dp"
+            android:src="@drawable/chart_blue"
+            android:scaleType="fitXY"
+            android:contentDescription="Static performance chart"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp" />
+    </LinearLayout>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="12sp"
+        android:textColor="@color/muted"
+        android:fontFamily="sans-serif" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/card"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:minHeight="52dp"
+        android:layout_marginTop="8dp">
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_person"
+            android:contentDescription="person"
+            android:padding="2dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add a comment…"
+            android:textSize="15sp"
+            android:textColor="@color/ink"
+            android:fontFamily="sans-serif"
+            android:layout_marginStart="12dp"
+            android:paddingTop="14dp"
+            android:paddingBottom="14dp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="16dp"
+        android:paddingBottom="22dp">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@shillbee"
+            android:textSize="23sp"
+            android:textColor="@color/ink"
+            android:fontFamily="sans-serif-medium"
+            android:layout_weight="1" />
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_settings"
+            android:contentDescription="settings"
+            android:padding="2dp"
+            android:tag="settings"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+        <TextView
+            android:layout_width="74dp"
+            android:layout_height="74dp"
+            android:text="AR"
+            android:textSize="15sp"
+            android:textColor="@color/ink"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:background="@drawable/avatar_blue" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1,204       312        18 Followers   Following   Theses"
+            android:textSize="14sp"
+            android:textColor="@color/ink"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:layout_marginStart="18dp" />
+    </LinearLayout>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Abbas Raza"
+        android:textSize="15sp"
+        android:textColor="@color/ink"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginTop="20dp" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Long-term · Value. Learning the PSX one thesis at a time. Islamabad"
+        android:textSize="14sp"
+        android:textColor="@color/muted"
+        android:fontFamily="sans-serif"
+        android:layout_marginTop="8dp" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✎  Edit profile"
+            android:textSize="13sp"
+            android:textColor="@color/ink"
+            android:fontFamily="sans-serif"
+            android:padding="15dp"
+            android:background="@drawable/outline"
+            android:tag="edit_profile"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+  Record a trade"
+            android:textSize="13sp"
+            android:textColor="@color/ink"
+            android:fontFamily="sans-serif"
+            android:padding="15dp"
+            android:background="@drawable/card"
+            android:layout_marginStart="8dp"
+            android:tag="record"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/card"
+        android:padding="16dp"
+        android:layout_marginBottom="14dp"
+        android:layout_marginTop="18dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Portfolio value                         ◉ Followers"
+            android:textSize="12sp"
+            android:textColor="@color/muted"
+            android:fontFamily="sans-serif" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rs 1,248,560"
+            android:textSize="30sp"
+            android:textColor="@color/ink"
+            android:fontFamily="monospace"
+            android:layout_marginTop="14dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+1.01% today   +22.4% all time"
+            android:textSize="13sp"
+            android:textColor="@color/green"
+            android:fontFamily="sans-serif"
+            android:layout_marginTop="12dp" />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:background="@drawable/allocation"
+            android:layout_marginTop="12dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="● Banks 38%   ● Oil &amp; Gas 22%   ● Tech 18% ● Fertilizer 14%   ● Other 8%"
+            android:textSize="11sp"
+            android:textColor="@color/muted"
+            android:fontFamily="sans-serif"
+            android:layout_marginTop="10dp" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Positions"
+            android:textSize="13sp"
+            android:textColor="@color/ink"
+            android:fontFamily="sans-serif"
+            android:paddingEnd="20dp"
+            android:paddingBottom="12dp"
+            android:tag="profile"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Transactions"
+            android:textSize="13sp"
+            android:textColor="@color/muted"
+            android:fontFamily="sans-serif"
+            android:paddingEnd="20dp"
+            android:paddingBottom="12dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Theses"
+            android:textSize="13sp"
+            android:textColor="@color/muted"
+            android:fontFamily="sans-serif"
+            android:paddingEnd="20dp"
+            android:paddingBottom="12dp"
+            android:tag="feed"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calls"
+            android:textSize="13sp"
+            android:textColor="@color/muted"
+            android:fontFamily="sans-serif"
+            android:paddingEnd="20dp"
+            android:paddingBottom="12dp"
+            android:tag="feed"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground" />
+    </LinearLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/border" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:tag="stock"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackground"
+        android:layout_marginTop="12dp">
+        <TextView
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:text="ME"
+            android:textSize="15sp"
+            android:textColor="@color/ink"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:background="@drawable/avatar_green" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="12dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MEBL"
+                android:textSize="14sp"
+                android:textColor="@color/ink"
+                android:fontFamily="sans-serif-medium" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="120 sh · avg Rs 298.00"
+                android:textSize="12sp"
+                android:textColor="@color/muted"
+                android:fontFamily="sans-serif"
+                android:maxLines="1"
+                android:ellipsize="end" />
+        </LinearLayout>
+        <ImageView
+            android:layout_width="58dp"
+            android:layout_height="28dp"
+            android:src="@drawable/sparkline"
+            android:contentDescription="Static price trend" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="10dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rs 41,058"
+                android:textSize="14sp"
+                android:textColor="@color/ink"
+                android:fontFamily="monospace" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+14.66%"
+                android:textSize="12sp"
+                android:textColor="@color/green"
+                android:fontFamily="sans-serif"
+                android:layout_gravity="end" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:tag="stock"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackground">
+        <TextView
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:text="SY"
+            android:textSize="15sp"
+            android:textColor="@color/ink"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:background="@drawable/avatar_royal" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="12dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SYS"
+                android:textSize="14sp"
+                android:textColor="@color/ink"
+                android:fontFamily="sans-serif-medium" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="60 sh · avg Rs 540.00"
+                android:textSize="12sp"
+                android:textColor="@color/muted"
+                android:fontFamily="sans-serif"
+                android:maxLines="1"
+                android:ellipsize="end" />
+        </LinearLayout>
+        <ImageView
+            android:layout_width="58dp"
+            android:layout_height="28dp"
+            android:src="@drawable/sparkline"
+            android:contentDescription="Static price trend" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="10dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rs 36,768"
+                android:textSize="14sp"
+                android:textColor="@color/ink"
+                android:fontFamily="monospace" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+13.48%"
+                android:textSize="12sp"
+                android:textColor="@color/green"
+                android:fontFamily="sans-serif"
+                android:layout_gravity="end" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:tag="stock"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackground">
+        <TextView
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:text="FF"
+            android:textSize="15sp"
+            android:textColor="@color/ink"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:background="@drawable/avatar_green" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="12dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FFC"
+                android:textSize="14sp"
+                android:textColor="@color/ink"
+                android:fontFamily="sans-serif-medium" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fauji Fertilizer"
+                android:textSize="12sp"
+                android:textColor="@color/muted"
+                android:fontFamily="sans-serif"
+                android:maxLines="1"
+                android:ellipsize="end" />
+        </LinearLayout>
+        <ImageView
+            android:layout_width="58dp"
+            android:layout_height="28dp"
+            android:src="@drawable/chart_down"
+            android:contentDescription="Static price trend" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="10dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rs 389.40"
+                android:textSize="14sp"
+                android:textColor="@color/ink"
+                android:fontFamily="monospace" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="−0.62%"
+                android:textSize="12sp"
+                android:textColor="@color/orange"
+                android:fontFamily="sans-serif"
+                android:layout_gravity="end" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:tag="stock"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackground">
+        <TextView
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:text="HU"
+            android:textSize="15sp"
+            android:textColor="@color/ink"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:background="@drawable/avatar_cyan" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="12dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="HUBC"
+                android:textSize="14sp"
+                android:textColor="@color/ink"
+                android:fontFamily="sans-serif-medium" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hub Power"
+                android:textSize="12sp"
+                android:textColor="@color/muted"
+                android:fontFamily="sans-serif"
+                android:maxLines="1"
+                android:ellipsize="end" />
+        </LinearLayout>
+        <ImageView
+            android:layout_width="58dp"
+            android:layout_height="28dp"
+            android:src="@drawable/chart_down"
+            android:contentDescription="Static price trend" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="10dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rs 146.20"
+                android:textSize="14sp"
+                android:textColor="@color/ink"
+                android:fontFamily="monospace" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="−1.24%"
+                android:textSize="12sp"
+                android:textColor="@color/orange"
+                android:fontFamily="sans-serif"
+                android:layout_gravity="end" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Watchlist"
+        android:textSize="14sp"
+        android:textColor="@color/ink"
+        android:fontFamily="sans-serif-medium"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:padding="14dp"
+        android:minHeight="48dp"
+        android:background="@drawable/outline"
+        android:layout_marginTop="10dp"
+        android:tag="watchlist"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackground" />
+</LinearLayout>
