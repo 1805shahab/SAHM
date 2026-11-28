@@ -1,8 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
-<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="320dp" android:height="180dp" android:viewportWidth="100" android:viewportHeight="100">
-    <path android:pathData="M0,35H100" android:strokeColor="#29273F" android:strokeWidth="0.4"/>
-    <path android:pathData="M0,60H100" android:strokeColor="#29273F" android:strokeWidth="0.4"/>
-    <path android:pathData="M0,85H100" android:strokeColor="#29273F" android:strokeWidth="0.4"/>
-    <path android:pathData="M0,83L6,79L12,81L18,72L24,75L30,65L36,68L42,59L48,63L54,52L60,56L66,45L72,49L78,38L84,42L90,30L96,25L100,23L100,100L0,100Z" android:fillColor="#00D65E" android:fillAlpha="0.12"/>
-    <path android:pathData="M0,83L6,79L12,81L18,72L24,75L30,65L36,68L42,59L48,63L54,52L60,56L66,45L72,49L78,38L84,42L90,30L96,25L100,23" android:strokeColor="#00D65E" android:strokeWidth="0.8" android:fillColor="@android:color/transparent"/>
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path
+        android:pathData="M0,35H100"
+        android:strokeColor="#29273F"
+        android:strokeWidth="0.4"/>
+    <path
+        android:pathData="M0,60H100"
+        android:strokeColor="#29273F"
+        android:strokeWidth="0.4"/>
+    <path
+        android:pathData="M0,85H100"
+        android:strokeColor="#29273F"
+        android:strokeWidth="0.4"/>
+    <path
+        android:pathData="M0,83L6,79L12,81L18,72L24,75L30,65L36,68L42,59L48,63L54,52L60,56L66,45L72,49L78,38L84,42L90,30L96,25L100,23L100,100L0,100Z"
+        android:fillColor="#00D65E"
+        android:fillAlpha="0.12"/>
+    <path
+        android:pathData="M0,83L6,79L12,81L18,72L24,75L30,65L36,68L42,59L48,63L54,52L60,56L66,45L72,49L78,38L84,42L90,30L96,25L100,23"
+        android:strokeColor="#00D65E"
+        android:strokeWidth="0.8"
+        android:fillColor="@android:color/transparent"/>
 </vector>

@@ -4,7 +4,10 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:orientation="vertical"
-    android:padding="20dp">
+    android:padding="20dp"
+    android:paddingBottom="28dp"
+    android:clipChildren="true"
+    android:clipToPadding="true">
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -12,7 +15,9 @@
         android:background="@drawable/card"
         android:padding="16dp"
         android:layout_marginBottom="14dp"
-        android:layout_marginTop="60dp">
+        android:layout_marginTop="60dp"
+        android:clipChildren="true"
+        android:clipToPadding="true">
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -23,7 +28,10 @@
             android:tag="stock"
             android:clickable="true"
             android:focusable="true"
-            android:foreground="?android:attr/selectableItemBackground">
+            android:foreground="?android:attr/selectableItemBackground"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:baselineAligned="false">
             <TextView
                 android:layout_width="42dp"
                 android:layout_height="42dp"
@@ -38,7 +46,9 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:orientation="vertical"
-                android:layout_marginStart="12dp">
+                android:layout_marginStart="12dp"
+                android:clipChildren="true"
+                android:clipToPadding="true">
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -50,7 +60,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Meezan Bank"
-                    android:textSize="12sp"
+                    android:textSize="13sp"
                     android:textColor="@color/muted"
                     android:fontFamily="sans-serif"
                     android:maxLines="1"
@@ -65,7 +75,9 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:layout_marginStart="10dp">
+                android:layout_marginStart="10dp"
+                android:clipChildren="true"
+                android:clipToPadding="true">
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -77,7 +89,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="+2.41%"
-                    android:textSize="12sp"
+                    android:textSize="13sp"
                     android:textColor="@color/green"
                     android:fontFamily="sans-serif"
                     android:layout_gravity="end" />
@@ -90,7 +102,9 @@
         android:orientation="vertical"
         android:background="@drawable/card"
         android:padding="16dp"
-        android:layout_marginBottom="14dp">
+        android:layout_marginBottom="14dp"
+        android:clipChildren="true"
+        android:clipToPadding="true">
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -101,7 +115,10 @@
             android:tag="stock"
             android:clickable="true"
             android:focusable="true"
-            android:foreground="?android:attr/selectableItemBackground">
+            android:foreground="?android:attr/selectableItemBackground"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:baselineAligned="false">
             <TextView
                 android:layout_width="42dp"
                 android:layout_height="42dp"
@@ -116,7 +133,9 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:orientation="vertical"
-                android:layout_marginStart="12dp">
+                android:layout_marginStart="12dp"
+                android:clipChildren="true"
+                android:clipToPadding="true">
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -128,7 +147,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Systems Ltd"
-                    android:textSize="12sp"
+                    android:textSize="13sp"
                     android:textColor="@color/muted"
                     android:fontFamily="sans-serif"
                     android:maxLines="1"
@@ -143,7 +162,9 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:layout_marginStart="10dp">
+                android:layout_marginStart="10dp"
+                android:clipChildren="true"
+                android:clipToPadding="true">
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -155,7 +176,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="+4.12%"
-                    android:textSize="12sp"
+                    android:textSize="13sp"
                     android:textColor="@color/green"
                     android:fontFamily="sans-serif"
                     android:layout_gravity="end" />
@@ -168,7 +189,9 @@
         android:orientation="vertical"
         android:background="@drawable/card"
         android:padding="16dp"
-        android:layout_marginBottom="14dp">
+        android:layout_marginBottom="14dp"
+        android:clipChildren="true"
+        android:clipToPadding="true">
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -179,7 +202,10 @@
             android:tag="stock"
             android:clickable="true"
             android:focusable="true"
-            android:foreground="?android:attr/selectableItemBackground">
+            android:foreground="?android:attr/selectableItemBackground"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:baselineAligned="false">
             <TextView
                 android:layout_width="42dp"
                 android:layout_height="42dp"
@@ -194,7 +220,9 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:orientation="vertical"
-                android:layout_marginStart="12dp">
+                android:layout_marginStart="12dp"
+                android:clipChildren="true"
+                android:clipToPadding="true">
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -206,7 +234,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Fauji Fertilizer"
-                    android:textSize="12sp"
+                    android:textSize="13sp"
                     android:textColor="@color/muted"
                     android:fontFamily="sans-serif"
                     android:maxLines="1"
@@ -221,7 +249,9 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:layout_marginStart="10dp">
+                android:layout_marginStart="10dp"
+                android:clipChildren="true"
+                android:clipToPadding="true">
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -233,7 +263,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="−0.62%"
-                    android:textSize="12sp"
+                    android:textSize="13sp"
                     android:textColor="@color/orange"
                     android:fontFamily="sans-serif"
                     android:layout_gravity="end" />
@@ -256,7 +286,7 @@
         android:textColor="@color/muted"
         android:fontFamily="sans-serif"
         android:layout_marginTop="16dp" />
-    <TextView
+    <Button
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Create account"
@@ -266,14 +296,18 @@
         android:layout_gravity="center"
         android:gravity="center"
         android:padding="14dp"
-        android:minHeight="48dp"
-        android:background="@drawable/primary"
+        android:minHeight="54dp"
+        android:background="@drawable/action_primary"
         android:layout_marginTop="24dp"
         android:tag="signup"
         android:clickable="true"
         android:focusable="true"
-        android:foreground="?android:attr/selectableItemBackground" />
-    <TextView
+        android:foreground="?android:attr/selectableItemBackground"
+        style="@style/SahmAction"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:includeFontPadding="true" />
+    <Button
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="I already have an account"
@@ -283,13 +317,17 @@
         android:layout_gravity="center"
         android:gravity="center"
         android:padding="14dp"
-        android:minHeight="48dp"
-        android:background="@drawable/outline"
+        android:minHeight="54dp"
+        android:background="@drawable/action_secondary"
         android:layout_marginTop="10dp"
         android:tag="login"
         android:clickable="true"
         android:focusable="true"
-        android:foreground="?android:attr/selectableItemBackground" />
+        android:foreground="?android:attr/selectableItemBackground"
+        style="@style/SahmAction"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:includeFontPadding="true" />
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

@@ -1,179 +1,152 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:orientation="vertical"
-    android:padding="20dp">
+    android:paddingBottom="28dp"
+    android:clipChildren="true"
+    android:clipToPadding="true">
     <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
         android:orientation="horizontal"
         android:gravity="center_vertical"
-        android:layout_gravity="start"
-        android:layout_marginTop="45dp">
-        <ImageView
-            android:layout_width="30dp"
-            android:layout_height="30dp"
-            android:src="@drawable/logo_mark"
-            android:contentDescription="SAHM logo"
-            android:layout_marginEnd="12dp" />
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="sahm"
-            android:textSize="29sp"
-            android:textColor="@color/lavender"
-            android:fontFamily="sans-serif-medium" />
-    </LinearLayout>
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Welcome back"
-        android:textSize="24sp"
-        android:textColor="@color/ink"
-        android:fontFamily="sans-serif-medium"
-        android:layout_marginTop="26dp" />
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Log in with your email or Pakistani mobile number."
-        android:textSize="15sp"
-        android:textColor="@color/muted"
-        android:fontFamily="sans-serif"
-        android:layout_marginTop="10dp" />
-    <LinearLayout
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        android:layout_marginTop="18dp">
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:baselineAligned="false">
         <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Email"
-            android:textSize="12sp"
-            android:textColor="@color/muted"
-            android:fontFamily="sans-serif"
-            android:gravity="center"
-            android:paddingStart="13dp"
-            android:paddingEnd="13dp"
-            android:paddingTop="9dp"
-            android:paddingBottom="9dp"
-            android:layout_marginEnd="7dp"
-            android:background="@drawable/outline" />
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Mobile number"
-            android:textSize="12sp"
-            android:textColor="@color/background"
-            android:fontFamily="sans-serif"
-            android:gravity="center"
-            android:paddingStart="13dp"
-            android:paddingEnd="13dp"
-            android:paddingTop="9dp"
-            android:paddingBottom="9dp"
-            android:layout_marginEnd="7dp"
-            android:background="@drawable/white_pill" />
-    </LinearLayout>
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Mobile number"
-        android:textSize="12sp"
-        android:textColor="@color/muted"
-        android:fontFamily="sans-serif"
-        android:layout_marginTop="16dp" />
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        android:background="@drawable/focus"
-        android:paddingStart="14dp"
-        android:paddingEnd="14dp"
-        android:minHeight="52dp"
-        android:layout_marginTop="8dp">
-        <ImageView
-            android:layout_width="24dp"
-            android:layout_height="24dp"
-            android:src="@drawable/ic_phone"
-            android:contentDescription="phone"
-            android:padding="2dp" />
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="+92 300 1234567"
-            android:textSize="15sp"
+            android:text="Welcome back"
             android:textColor="@color/ink"
-            android:fontFamily="sans-serif"
-            android:layout_marginStart="12dp"
-            android:paddingTop="14dp"
-            android:paddingBottom="14dp" />
+            android:textSize="22sp"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_marginStart="0dp"
+            android:fontFamily="sans-serif-medium"
+            android:layout_height="wrap_content" />
     </LinearLayout>
     <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="We’ll text you a 6-digit code"
-        android:textSize="11sp"
+        android:text="Use your email and password to continue."
         android:textColor="@color/muted"
-        android:fontFamily="sans-serif"
-        android:layout_marginTop="18dp" />
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Send code"
         android:textSize="14sp"
-        android:textColor="@color/ink"
-        android:fontFamily="sans-serif-medium"
-        android:layout_gravity="center"
-        android:gravity="center"
-        android:padding="14dp"
-        android:minHeight="48dp"
-        android:background="@drawable/primary"
-        android:layout_marginTop="10dp"
-        android:tag="otp"
-        android:clickable="true"
-        android:focusable="true"
-        android:foreground="?android:attr/selectableItemBackground" />
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
     <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="────────────────  or  ────────────────"
-        android:textSize="12sp"
+        android:text="Email"
         android:textColor="@color/muted"
-        android:fontFamily="sans-serif"
-        android:gravity="center"
-        android:layout_marginTop="18dp" />
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="◉  Continue with Google"
-        android:textSize="14sp"
-        android:textColor="@color/ink"
-        android:fontFamily="sans-serif-medium"
-        android:layout_gravity="center"
-        android:gravity="center"
-        android:padding="14dp"
-        android:minHeight="48dp"
-        android:background="@drawable/outline"
-        android:layout_marginTop="10dp"
-        android:tag="otp"
-        android:clickable="true"
-        android:focusable="true"
-        android:foreground="?android:attr/selectableItemBackground" />
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="New to SAHM? Create an account"
         android:textSize="13sp"
-        android:textColor="@color/blue"
-        android:fontFamily="sans-serif"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <EditText
+        android:id="@+id/email_input"
+        android:textColor="@color/ink"
+        android:textColorHint="@color/muted"
+        android:textSize="15sp"
+        android:background="@drawable/field_background"
+        android:padding="14dp"
+        android:minHeight="54dp"
+        android:inputType="textEmailAddress"
+        android:hint="you@example.com"
+        android:maxLength="120"
+        android:minLines="1"
+        android:gravity="center_vertical"
+        android:singleLine="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:selectAllOnFocus="false" />
+    <TextView
+        android:text="Password"
+        android:textColor="@color/muted"
+        android:textSize="13sp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <EditText
+        android:id="@+id/password_input"
+        android:textColor="@color/ink"
+        android:textColorHint="@color/muted"
+        android:textSize="15sp"
+        android:background="@drawable/field_background"
+        android:padding="14dp"
+        android:minHeight="54dp"
+        android:inputType="textPassword"
+        android:hint="At least 8 characters"
+        android:maxLength="72"
+        android:minLines="1"
+        android:gravity="center_vertical"
+        android:singleLine="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:selectAllOnFocus="false" />
+    <TextView
+        android:text=""
+        android:textColor="@color/muted"
+        android:textSize="13sp"
+        android:layout_marginTop="16dp"
+        android:accessibilityLiveRegion="polite"
+        android:id="@+id/status_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="12dp"
+        android:lineSpacingExtra="3dp" />
+    <Button
+        android:text="Log in"
+        android:textColor="@color/ink"
+        android:textSize="14sp"
         android:gravity="center"
-        android:tag="signup"
+        android:padding="14dp"
+        android:minHeight="54dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/action_primary"
         android:clickable="true"
         android:focusable="true"
-        android:foreground="?android:attr/selectableItemBackground"
-        android:layout_marginTop="120dp" />
+        android:id="@+id/submit_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/SahmAction"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:includeFontPadding="true" />
+    <Button
+        android:text="Create an account"
+        android:textColor="@color/ink"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:padding="14dp"
+        android:minHeight="54dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/action_secondary"
+        android:clickable="true"
+        android:focusable="true"
+        android:tag="signup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/SahmAction"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:includeFontPadding="true" />
+    <Button
+        android:text="Connection settings"
+        android:textColor="@color/lavender"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:padding="14dp"
+        android:minHeight="54dp"
+        android:layout_marginTop="12dp"
+        android:background="@android:color/transparent"
+        android:clickable="true"
+        android:focusable="true"
+        android:id="@+id/api_server_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/SahmAction"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:includeFontPadding="true" />
 </LinearLayout>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="18dp"
+    android:layout_height="200dp"
+    android:gravity="center_horizontal"
+    android:clickable="true"
+    android:focusable="true"
+    android:background="@drawable/nav_selected">
+    <RelativeLayout
+        android:layout_width="18dp"
+        android:layout_height="176dp">
+        <View
+            android:id="@+id/candle_wick"
+            android:layout_width="1dp"
+            android:layout_height="1dp"
+            android:layout_centerHorizontal="true"
+            android:background="@color/green" />
+        <View
+            android:id="@+id/candle_body"
+            android:layout_width="8dp"
+            android:layout_height="1dp"
+            android:layout_centerHorizontal="true"
+            android:background="@color/green" />
+    </RelativeLayout>
+    <TextView
+        android:id="@+id/candle_date"
+        android:layout_width="18dp"
+        android:layout_height="24dp"
+        android:textSize="9sp"
+        android:textColor="@color/muted"
+        android:gravity="center" />
+</LinearLayout>

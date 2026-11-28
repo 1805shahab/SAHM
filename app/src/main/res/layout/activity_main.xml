@@ -1,10 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout
+<LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
-    android:fitsSystemWindows="true"
+    android:id="@+id/screen_root"
+    android:orientation="vertical"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/background">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/screen_content"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:paddingBottom="12dp"
+        android:layout_weight="1" />
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -14,10 +22,12 @@
         android:background="@drawable/card"
         android:layout_margin="10dp"
         android:id="@+id/bottom_navigation"
-        android:layout_alignParentBottom="true">
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:baselineAligned="false">
         <LinearLayout
             android:layout_width="0dp"
-            android:layout_height="52dp"
+            android:layout_height="64dp"
             android:layout_weight="1"
             android:orientation="vertical"
             android:gravity="center"
@@ -25,17 +35,28 @@
             android:clickable="true"
             android:focusable="true"
             android:foreground="?android:attr/selectableItemBackground"
-            android:background="@drawable/nav_selected">
+            android:background="@drawable/nav_selected"
+            android:clipChildren="true"
+            android:clipToPadding="true"
+            android:contentDescription="Home">
             <ImageView
                 android:layout_width="28dp"
                 android:layout_height="28dp"
                 android:src="@drawable/ic_home"
                 android:contentDescription="home"
                 android:padding="2dp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Home"
+                android:textSize="11sp"
+                android:textColor="@color/nav_label"
+                android:duplicateParentState="true"
+                android:layout_marginTop="4dp" />
         </LinearLayout>
         <LinearLayout
             android:layout_width="0dp"
-            android:layout_height="52dp"
+            android:layout_height="64dp"
             android:layout_weight="1"
             android:orientation="vertical"
             android:gravity="center"
@@ -43,17 +64,28 @@
             android:clickable="true"
             android:focusable="true"
             android:foreground="?android:attr/selectableItemBackground"
-            android:background="@drawable/nav_selected">
+            android:background="@drawable/nav_selected"
+            android:clipChildren="true"
+            android:clipToPadding="true"
+            android:contentDescription="Markets">
             <ImageView
                 android:layout_width="28dp"
                 android:layout_height="28dp"
                 android:src="@drawable/ic_trend"
                 android:contentDescription="trend"
                 android:padding="2dp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Markets"
+                android:textSize="11sp"
+                android:textColor="@color/nav_label"
+                android:duplicateParentState="true"
+                android:layout_marginTop="4dp" />
         </LinearLayout>
         <LinearLayout
             android:layout_width="0dp"
-            android:layout_height="52dp"
+            android:layout_height="64dp"
             android:layout_weight="1"
             android:orientation="vertical"
             android:gravity="center"
@@ -61,17 +93,28 @@
             android:clickable="true"
             android:focusable="true"
             android:foreground="?android:attr/selectableItemBackground"
-            android:background="@drawable/nav_selected">
+            android:background="@drawable/nav_selected"
+            android:clipChildren="true"
+            android:clipToPadding="true"
+            android:contentDescription="Feed">
             <ImageView
                 android:layout_width="28dp"
                 android:layout_height="28dp"
                 android:src="@drawable/ic_bars"
                 android:contentDescription="bars"
                 android:padding="2dp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Feed"
+                android:textSize="11sp"
+                android:textColor="@color/nav_label"
+                android:duplicateParentState="true"
+                android:layout_marginTop="4dp" />
         </LinearLayout>
         <LinearLayout
             android:layout_width="0dp"
-            android:layout_height="52dp"
+            android:layout_height="64dp"
             android:layout_weight="1"
             android:orientation="vertical"
             android:gravity="center"
@@ -79,17 +122,28 @@
             android:clickable="true"
             android:focusable="true"
             android:foreground="?android:attr/selectableItemBackground"
-            android:background="@drawable/nav_selected">
+            android:background="@drawable/nav_selected"
+            android:clipChildren="true"
+            android:clipToPadding="true"
+            android:contentDescription="Discover">
             <ImageView
                 android:layout_width="28dp"
                 android:layout_height="28dp"
                 android:src="@drawable/ic_compass"
                 android:contentDescription="compass"
                 android:padding="2dp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Discover"
+                android:textSize="11sp"
+                android:textColor="@color/nav_label"
+                android:duplicateParentState="true"
+                android:layout_marginTop="4dp" />
         </LinearLayout>
         <LinearLayout
             android:layout_width="0dp"
-            android:layout_height="52dp"
+            android:layout_height="64dp"
             android:layout_weight="1"
             android:orientation="vertical"
             android:gravity="center"
@@ -97,23 +151,41 @@
             android:clickable="true"
             android:focusable="true"
             android:foreground="?android:attr/selectableItemBackground"
-            android:background="@drawable/nav_selected">
-            <TextView
+            android:background="@drawable/nav_selected"
+            android:clipChildren="true"
+            android:clipToPadding="true"
+            android:contentDescription="Profile">
+            <RelativeLayout
                 android:layout_width="32dp"
-                android:layout_height="32dp"
-                android:text="AR"
-                android:textSize="15sp"
-                android:textColor="@color/ink"
-                android:fontFamily="sans-serif-medium"
-                android:gravity="center"
-                android:background="@drawable/avatar_blue" />
+                android:layout_height="32dp">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="AR"
+                    android:textSize="15sp"
+                    android:textColor="@color/ink"
+                    android:fontFamily="sans-serif-medium"
+                    android:gravity="center"
+                    android:background="@drawable/avatar_blue"
+                    android:id="@+id/photo_initials" />
+                <ImageView
+                    android:id="@+id/profile_photo"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/avatar_blue"
+                    android:clipToOutline="true"
+                    android:scaleType="centerCrop"
+                    android:visibility="invisible"
+                    android:contentDescription="Your profile photo" />
+            </RelativeLayout>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Profile"
+                android:textSize="11sp"
+                android:textColor="@color/nav_label"
+                android:duplicateParentState="true"
+                android:layout_marginTop="4dp" />
         </LinearLayout>
     </LinearLayout>
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/screen_content"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_above="@id/bottom_navigation"
-        android:clipToPadding="false"
-        android:paddingBottom="8dp" />
-</RelativeLayout>
+</LinearLayout>

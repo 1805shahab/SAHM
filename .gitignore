@@ -1,15 +1,27 @@
+# Android Studio and generated files
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
+.gradle/
+.kotlin/
+.idea/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
 local.properties
+*.apk
+*.aab
+
+# Local Firebase and server configuration
+/app/google-services.json
+/backend/fcm.local.php
+*service-account*.json
+*firebase-adminsdk*.json
+.env
+.env.local
+
+# Signing and runtime data
+*.jks
+*.keystore
+*.log
+sess_*

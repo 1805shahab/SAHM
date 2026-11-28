@@ -1,263 +1,219 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:orientation="vertical"
-    android:padding="20dp">
+    android:paddingBottom="28dp"
+    android:clipChildren="true"
+    android:clipToPadding="true">
     <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
         android:orientation="horizontal"
         android:gravity="center_vertical"
         android:paddingTop="16dp"
-        android:paddingBottom="22dp">
+        android:paddingBottom="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:baselineAligned="false">
         <ImageView
-            android:layout_width="24dp"
-            android:layout_height="24dp"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
             android:src="@drawable/ic_back"
-            android:contentDescription="back"
-            android:padding="2dp"
+            android:contentDescription="Back"
             android:tag="back"
             android:clickable="true"
             android:focusable="true"
-            android:foreground="?android:attr/selectableItemBackground" />
+            android:padding="12dp" />
         <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:text="New thesis"
-            android:textSize="18sp"
+            android:text="New / edit thesis"
             android:textColor="@color/ink"
+            android:textSize="22sp"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_marginStart="12dp"
             android:fontFamily="sans-serif-medium"
-            android:layout_marginStart="14dp"
-            android:layout_weight="1" />
-        <ImageView
-            android:layout_width="24dp"
-            android:layout_height="24dp"
-            android:src="@drawable/ic_check"
-            android:contentDescription="check"
-            android:padding="2dp"
-            android:tag="feed"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+    <TextView
+        android:text="Stock symbol"
+        android:textColor="@color/muted"
+        android:textSize="13sp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <EditText
+        android:id="@+id/symbol_input"
+        android:textColor="@color/ink"
+        android:textColorHint="@color/muted"
+        android:textSize="15sp"
+        android:background="@drawable/field_background"
+        android:padding="14dp"
+        android:minHeight="54dp"
+        android:inputType="textCapCharacters"
+        android:hint="MEBL"
+        android:maxLength="12"
+        android:minLines="1"
+        android:gravity="center_vertical"
+        android:singleLine="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:selectAllOnFocus="false" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:baselineAligned="false"
+        android:layout_marginTop="12dp">
+        <Button
+            android:text="Bullish"
+            android:textColor="@color/ink"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:padding="10dp"
+            android:minHeight="54dp"
+            android:layout_marginTop="0dp"
+            android:background="@drawable/action_secondary"
             android:clickable="true"
             android:focusable="true"
-            android:foreground="?android:attr/selectableItemBackground" />
-    </LinearLayout>
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Stock"
-        android:textSize="12sp"
-        android:textColor="@color/muted"
-        android:fontFamily="sans-serif" />
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        android:background="@drawable/card"
-        android:paddingStart="14dp"
-        android:paddingEnd="14dp"
-        android:minHeight="52dp"
-        android:layout_marginTop="8dp">
-        <ImageView
-            android:layout_width="24dp"
-            android:layout_height="24dp"
-            android:src="@drawable/ic_search"
-            android:contentDescription="search"
-            android:padding="2dp" />
-        <TextView
-            android:layout_width="wrap_content"
+            android:id="@+id/bullish_button"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:text="MEBL · Meezan Bank"
-            android:textSize="15sp"
-            android:textColor="@color/ink"
-            android:fontFamily="sans-serif"
-            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            style="@style/SahmAction"
             android:paddingTop="14dp"
-            android:paddingBottom="14dp" />
-    </LinearLayout>
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        android:layout_marginTop="18dp">
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Bullish"
-            android:textSize="12sp"
-            android:textColor="@color/background"
-            android:fontFamily="sans-serif"
-            android:gravity="center"
-            android:paddingStart="13dp"
-            android:paddingEnd="13dp"
-            android:paddingTop="9dp"
-            android:paddingBottom="9dp"
-            android:layout_marginEnd="7dp"
-            android:background="@drawable/white_pill" />
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
+            android:paddingBottom="14dp"
+            android:includeFontPadding="true" />
+        <Button
             android:text="Bearish"
-            android:textSize="12sp"
-            android:textColor="@color/muted"
-            android:fontFamily="sans-serif"
-            android:gravity="center"
-            android:paddingStart="13dp"
-            android:paddingEnd="13dp"
-            android:paddingTop="9dp"
-            android:paddingBottom="9dp"
-            android:layout_marginEnd="7dp"
-            android:background="@drawable/outline" />
-    </LinearLayout>
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Title"
-        android:textSize="12sp"
-        android:textColor="@color/muted"
-        android:fontFamily="sans-serif"
-        android:layout_marginTop="16dp" />
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        android:background="@drawable/card"
-        android:paddingStart="14dp"
-        android:paddingEnd="14dp"
-        android:minHeight="52dp"
-        android:layout_marginTop="8dp">
-        <ImageView
-            android:layout_width="24dp"
-            android:layout_height="24dp"
-            android:src="@drawable/ic_edit"
-            android:contentDescription="edit"
-            android:padding="2dp" />
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Meezan: spreads peak, but deposits…"
-            android:textSize="15sp"
             android:textColor="@color/ink"
-            android:fontFamily="sans-serif"
-            android:layout_marginStart="12dp"
-            android:paddingTop="14dp"
-            android:paddingBottom="14dp" />
-    </LinearLayout>
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Your thesis"
-        android:textSize="12sp"
-        android:textColor="@color/muted"
-        android:fontFamily="sans-serif"
-        android:layout_marginTop="18dp" />
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        android:background="@drawable/focus"
-        android:paddingStart="14dp"
-        android:paddingEnd="14dp"
-        android:minHeight="52dp"
-        android:layout_marginTop="8dp">
-        <ImageView
-            android:layout_width="24dp"
-            android:layout_height="24dp"
-            android:src="@drawable/ic_edit"
-            android:contentDescription="edit"
-            android:padding="2dp" />
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Even with the policy rate easing, Meezan’s current-account mix keeps its cost of funds the lowest in the sector."
-            android:textSize="15sp"
-            android:textColor="@color/ink"
-            android:fontFamily="sans-serif"
-            android:layout_marginStart="12dp"
-            android:paddingTop="14dp"
-            android:paddingBottom="14dp" />
-    </LinearLayout>
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Images · 1 of 4"
-        android:textSize="12sp"
-        android:textColor="@color/muted"
-        android:fontFamily="sans-serif"
-        android:layout_marginTop="18dp" />
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical">
-        <ImageView
-            android:layout_width="100dp"
-            android:layout_height="95dp"
-            android:src="@drawable/chart"
-            android:contentDescription="Chart attachment" />
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="⇧ Add image"
-            android:textSize="13sp"
-            android:textColor="@color/muted"
-            android:fontFamily="sans-serif"
-            android:gravity="center"
-            android:padding="20dp"
-            android:background="@drawable/outline" />
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="▣ Camera"
-            android:textSize="13sp"
-            android:textColor="@color/muted"
-            android:fontFamily="sans-serif"
-            android:gravity="center"
-            android:padding="20dp"
-            android:background="@drawable/outline" />
-    </LinearLayout>
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:background="@drawable/card"
-        android:padding="16dp"
-        android:layout_marginBottom="14dp"
-        android:layout_marginTop="18dp">
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="◉   Who can see this                    Public  ›"
             android:textSize="14sp"
-            android:textColor="@color/ink"
-            android:fontFamily="sans-serif" />
+            android:gravity="center"
+            android:padding="10dp"
+            android:minHeight="54dp"
+            android:layout_marginTop="0dp"
+            android:background="@drawable/action_secondary"
+            android:clickable="true"
+            android:focusable="true"
+            android:id="@+id/bearish_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            style="@style/SahmAction"
+            android:paddingTop="14dp"
+            android:paddingBottom="14dp"
+            android:includeFontPadding="true" />
     </LinearLayout>
     <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="▤  Draft saved on this device · uploads when online"
-        android:textSize="10sp"
+        android:text="Title"
         android:textColor="@color/muted"
-        android:fontFamily="sans-serif" />
-    <TextView
+        android:textSize="13sp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <EditText
+        android:id="@+id/title_input"
+        android:textColor="@color/ink"
+        android:textColorHint="@color/muted"
+        android:textSize="15sp"
+        android:background="@drawable/field_background"
+        android:padding="14dp"
+        android:minHeight="54dp"
+        android:inputType="textCapSentences"
+        android:hint="Your thesis title"
+        android:maxLength="180"
+        android:minLines="1"
+        android:gravity="center_vertical"
+        android:singleLine="true"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Post"
-        android:textSize="14sp"
+        android:selectAllOnFocus="false" />
+    <TextView
+        android:text="Your thesis"
+        android:textColor="@color/muted"
+        android:textSize="13sp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <EditText
+        android:id="@+id/body_input"
         android:textColor="@color/ink"
-        android:fontFamily="sans-serif-medium"
-        android:layout_gravity="center"
+        android:textColorHint="@color/muted"
+        android:textSize="15sp"
+        android:background="@drawable/field_background"
+        android:padding="14dp"
+        android:minHeight="54dp"
+        android:inputType="textMultiLine|textCapSentences"
+        android:hint="Write your thesis"
+        android:maxLength="10000"
+        android:minLines="7"
+        android:gravity="top|start"
+        android:singleLine="false"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:selectAllOnFocus="false" />
+    <Button
+        android:text="Visibility: public"
+        android:textColor="@color/ink"
+        android:textSize="14sp"
         android:gravity="center"
         android:padding="14dp"
-        android:minHeight="48dp"
-        android:background="@drawable/primary"
-        android:layout_marginTop="10dp"
-        android:tag="feed"
+        android:minHeight="54dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/action_secondary"
         android:clickable="true"
         android:focusable="true"
-        android:foreground="?android:attr/selectableItemBackground" />
+        android:id="@+id/visibility_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/SahmAction"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:includeFontPadding="true" />
+    <TextView
+        android:text="Images remain a UI prototype. Text drafts are saved on this device."
+        android:textColor="@color/muted"
+        android:textSize="13sp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <TextView
+        android:text=""
+        android:textColor="@color/muted"
+        android:textSize="13sp"
+        android:layout_marginTop="16dp"
+        android:accessibilityLiveRegion="polite"
+        android:id="@+id/status_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="12dp"
+        android:lineSpacingExtra="3dp" />
+    <Button
+        android:text="Publish / save changes"
+        android:textColor="@color/ink"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:padding="14dp"
+        android:minHeight="54dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/action_primary"
+        android:clickable="true"
+        android:focusable="true"
+        android:id="@+id/submit_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/SahmAction"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:includeFontPadding="true" />
 </LinearLayout>

@@ -1,0 +1,4 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true"><shape><solid android:color="#12111C"/><corners android:radius="14dp"/><stroke android:width="2dp" android:color="#7F8DFF"/></shape></item>
+    <item android:drawable="@drawable/card"/>
+</selector>

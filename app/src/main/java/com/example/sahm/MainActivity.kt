@@ -2,90 +2,150 @@ package com.example.sahm
 
 import android.app.Activity
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.os.Bundle
-import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import android.widget.TextView
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import com.example.sahm.data.SahmDatabaseHelper
+import com.example.sahm.data.SessionPreferences
+import com.example.sahm.navigation.ScreenLayouts
+import com.example.sahm.navigation.ScreenNavigator
+import com.example.sahm.network.LocalNetworkPermission
+import com.example.sahm.ui.ScreenContentAdapter
+import com.example.sahm.ui.ScreenController
+import com.example.sahm.ui.ScreenControllerFactory
+import com.example.sahm.ui.SafeScreen
+import com.example.sahm.ui.ProfilePhotos
+import com.example.sahm.network.ApiClient
+import com.example.sahm.notifications.PushRegistration
 
-/** XML-only static prototype. Kotlin only inflates layouts and opens screens. */
+// This Activity owns navigation and lifecycle only. Each feature has its own file.
 class MainActivity : Activity() {
+    private lateinit var database: SahmDatabaseHelper
+    private var controller: ScreenController? = null
+    private var refreshOnReturn = false
+    private var networkScreen = false
+    private var pickerResult: Intent? = null
+    private var pickerResultCode = Activity.RESULT_CANCELED
+    private var pickerRequestCode = 0
+    private val photoApi by lazy { ApiClient(this, "navigation-photo") }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val screen = intent.getStringExtra("screen") ?: "splash"
+        database = SahmDatabaseHelper(this)
+        var screen = intent.getStringExtra("screen") ?: "splash"
+        val notificationUser = intent.getIntExtra("notification_user", 0)
+        if (notificationUser != 0 && notificationUser != SessionPreferences(this).userId()) screen = "notifications"
+        networkScreen = screen !in setOf("splash", "welcome", "otp", "push")
+        val session = SessionPreferences(this)
+        val navigation = ScreenNavigator(this)
+        if (screen !in ScreenLayouts.publicScreens && !session.isLoggedIn()) {
+            navigation.open("login", clearHistory = true)
+            finish()
+            return
+        }
         if (screen == "splash") {
             setContentView(R.layout.screen_splash)
-            wire(findViewById(android.R.id.content))
+            findViewById<ViewGroup>(android.R.id.content).getChildAt(0).setOnClickListener {
+                navigation.open(if (session.isLoggedIn()) "home" else "welcome", clearHistory = true)
+            }
             return
         }
         setContentView(R.layout.activity_main)
-        val bottom = findViewById<View>(R.id.bottom_navigation)
-        bottom.visibility = if (screen in setOf("home", "markets", "search", "watchlist", "discover", "feed", "leaderboard", "profile")) View.VISIBLE else View.GONE
-        wire(bottom)
+        val bottom = findViewById<ViewGroup>(R.id.bottom_navigation)
+        bottom.visibility = if (screen in ScreenLayouts.bottomScreens) View.VISIBLE else View.GONE
+        SafeScreen.apply(this, findViewById(R.id.screen_root))
+        navigation.wire(bottom)
         val selected = when (screen) {
             "search", "leaderboard" -> "discover"
             "watchlist" -> "profile"
             else -> screen
         }
-        if (bottom is ViewGroup) for (i in 0 until bottom.childCount) {
-            bottom.getChildAt(i).isSelected = bottom.getChildAt(i).tag == selected
+        for (index in 0 until bottom.childCount) {
+            bottom.getChildAt(index).isSelected = bottom.getChildAt(index).tag == selected
+        }
+        if (bottom.visibility == View.VISIBLE && LocalNetworkPermission.isGranted(this)) {
+            ProfilePhotos.load(photoApi, bottom, session.userId(), session.name())
         }
         val content = findViewById<RecyclerView>(R.id.screen_content)
         content.layoutManager = LinearLayoutManager(this)
-        content.adapter = ScreenAdapter(layouts[screen] ?: R.layout.screen_home)
-    }
-
-    private fun wire(view: View) {
-        val destination = view.tag as? String
-        if (destination != null) view.setOnClickListener {
-            if (destination == "back") finish()
-            else {
-                val next = Intent(this, MainActivity::class.java)
-                next.putExtra("screen", destination)
-                startActivity(next)
+        content.adapter = ScreenContentAdapter(ScreenLayouts.layouts[screen] ?: R.layout.screen_home) { view ->
+            navigation.wire(view)
+            controller = ScreenControllerFactory.create(this, view, database, screen)
+            controller?.bind()
+            controller?.restoreState(savedInstanceState)
+            if (pickerRequestCode != 0) {
+                controller?.activityResult(pickerRequestCode, pickerResultCode, pickerResult)
+                pickerRequestCode = 0
+                pickerResult = null
+            }
+            if (!networkScreen || LocalNetworkPermission.isGranted(this)) {
+                controller?.refresh()
+            } else {
+                LocalNetworkPermission.request(this)
             }
         }
-        if (view is ViewGroup) for (i in 0 until view.childCount) wire(view.getChildAt(i))
     }
 
-    private inner class ScreenAdapter(private val layout: Int) : RecyclerView.Adapter<ScreenHolder>() {
-        override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ScreenHolder {
-            val view = LayoutInflater.from(parent.context).inflate(layout, parent, false)
-            wire(view)
-            return ScreenHolder(view)
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        super.onActivityResult(requestCode, resultCode, data)
+        if (controller == null) {
+            pickerRequestCode = requestCode
+            pickerResultCode = resultCode
+            pickerResult = data
+        } else controller?.activityResult(requestCode, resultCode, data)
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        controller?.saveState(outState)
+        super.onSaveInstanceState(outState)
+    }
+
+    override fun onResume() {
+        super.onResume()
+        PushRegistration.sync(this)
+        if (refreshOnReturn) {
+            if (!networkScreen || LocalNetworkPermission.isGranted(this)) {
+                controller?.refresh()
+            }
+            refreshOnReturn = false
         }
-        override fun onBindViewHolder(holder: ScreenHolder, position: Int) = Unit
-        override fun getItemCount() = 1
     }
-    private class ScreenHolder(view: View) : RecyclerView.ViewHolder(view)
 
-    companion object {
-        private val layouts = mapOf(
-            "splash" to R.layout.screen_splash,
-            "welcome" to R.layout.screen_welcome,
-            "signup" to R.layout.screen_signup,
-            "login" to R.layout.screen_login,
-            "otp" to R.layout.screen_otp,
-            "setup" to R.layout.screen_setup,
-            "home" to R.layout.screen_home,
-            "markets" to R.layout.screen_markets,
-            "search" to R.layout.screen_search,
-            "stock" to R.layout.screen_stock,
-            "watchlist" to R.layout.screen_watchlist,
-            "discover" to R.layout.screen_discover,
-            "feed" to R.layout.screen_feed,
-            "thesis" to R.layout.screen_thesis,
-            "new_thesis" to R.layout.screen_new_thesis,
-            "call" to R.layout.screen_call,
-            "notifications" to R.layout.screen_notifications,
-            "leaderboard" to R.layout.screen_leaderboard,
-            "profile" to R.layout.screen_profile,
-            "investor" to R.layout.screen_investor,
-            "edit_profile" to R.layout.screen_edit_profile,
-            "record" to R.layout.screen_record,
-            "settings" to R.layout.screen_settings,
-            "push" to R.layout.screen_push
-        )
+    override fun onRequestPermissionsResult(
+        requestCode: Int,
+        permissions: Array<out String>,
+        grantResults: IntArray
+    ) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+        if (requestCode == PushRegistration.PERMISSION_REQUEST) {
+            controller?.permissionResult(requestCode, grantResults.firstOrNull() == PackageManager.PERMISSION_GRANTED)
+            return
+        }
+        if (requestCode == LocalNetworkPermission.REQUEST_CODE) {
+            refreshOnReturn = false
+            if (grantResults.isNotEmpty() && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
+                controller?.refresh()
+            } else {
+                findViewById<TextView>(R.id.status_view)?.text =
+                    "Allow local-network access so SAHM can connect to your XAMPP server."
+            }
+        }
+    }
+
+    override fun onPause() {
+        controller?.pause()
+        refreshOnReturn = true
+        super.onPause()
+    }
+
+    override fun onDestroy() {
+        photoApi.cancel()
+        controller?.destroy()
+        database.close()
+        super.onDestroy()
     }
 }

@@ -1,183 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:orientation="vertical"
-    android:padding="20dp">
+    android:paddingBottom="28dp"
+    android:clipChildren="true"
+    android:clipToPadding="true">
     <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
         android:orientation="horizontal"
         android:gravity="center_vertical"
         android:paddingTop="16dp"
-        android:paddingBottom="22dp">
+        android:paddingBottom="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:baselineAligned="false">
         <ImageView
-            android:layout_width="24dp"
-            android:layout_height="24dp"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
             android:src="@drawable/ic_back"
-            android:contentDescription="back"
-            android:padding="2dp"
+            android:contentDescription="Back"
             android:tag="back"
             android:clickable="true"
             android:focusable="true"
-            android:foreground="?android:attr/selectableItemBackground" />
+            android:padding="12dp" />
         <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:text=""
-            android:textSize="18sp"
+            android:text="Verify OTP • prototype"
             android:textColor="@color/ink"
+            android:textSize="22sp"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_marginStart="12dp"
             android:fontFamily="sans-serif-medium"
-            android:layout_marginStart="14dp"
-            android:layout_weight="1" />
+            android:layout_height="wrap_content" />
     </LinearLayout>
-    <ImageView
-        android:layout_width="48dp"
-        android:layout_height="48dp"
-        android:src="@drawable/ic_phone"
-        android:contentDescription="phone"
-        android:padding="2dp" />
     <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Verify your number"
-        android:textSize="24sp"
+        android:text="SMS verification is not connected. This version uses PHP email/password authentication."
         android:textColor="@color/ink"
-        android:fontFamily="sans-serif-medium"
-        android:layout_marginTop="22dp" />
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Enter the 6-digit code we sent to +92 300 1234567."
-        android:textSize="16sp"
-        android:textColor="@color/muted"
-        android:fontFamily="sans-serif"
-        android:layout_marginTop="10dp" />
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        android:layout_marginTop="24dp">
-        <TextView
-            android:layout_width="0dp"
-            android:layout_weight="1"
-            android:layout_height="wrap_content"
-            android:text="4"
-            android:textSize="23sp"
-            android:textColor="@color/ink"
-            android:fontFamily="sans-serif-medium"
-            android:gravity="center"
-            android:background="@drawable/card"
-            android:paddingTop="12dp"
-            android:paddingBottom="12dp"
-            android:layout_marginEnd="7dp" />
-        <TextView
-            android:layout_width="0dp"
-            android:layout_weight="1"
-            android:layout_height="wrap_content"
-            android:text="8"
-            android:textSize="23sp"
-            android:textColor="@color/ink"
-            android:fontFamily="sans-serif-medium"
-            android:gravity="center"
-            android:background="@drawable/card"
-            android:paddingTop="12dp"
-            android:paddingBottom="12dp"
-            android:layout_marginEnd="7dp" />
-        <TextView
-            android:layout_width="0dp"
-            android:layout_weight="1"
-            android:layout_height="wrap_content"
-            android:text="1"
-            android:textSize="23sp"
-            android:textColor="@color/ink"
-            android:fontFamily="sans-serif-medium"
-            android:gravity="center"
-            android:background="@drawable/card"
-            android:paddingTop="12dp"
-            android:paddingBottom="12dp"
-            android:layout_marginEnd="7dp" />
-        <TextView
-            android:layout_width="0dp"
-            android:layout_weight="1"
-            android:layout_height="wrap_content"
-            android:text="9"
-            android:textSize="23sp"
-            android:textColor="@color/ink"
-            android:fontFamily="sans-serif-medium"
-            android:gravity="center"
-            android:background="@drawable/card"
-            android:paddingTop="12dp"
-            android:paddingBottom="12dp"
-            android:layout_marginEnd="7dp" />
-        <TextView
-            android:layout_width="0dp"
-            android:layout_weight="1"
-            android:layout_height="wrap_content"
-            android:text="│"
-            android:textSize="23sp"
-            android:textColor="@color/ink"
-            android:fontFamily="sans-serif-medium"
-            android:gravity="center"
-            android:background="@drawable/focus"
-            android:paddingTop="12dp"
-            android:paddingBottom="12dp"
-            android:layout_marginEnd="7dp" />
-        <TextView
-            android:layout_width="0dp"
-            android:layout_weight="1"
-            android:layout_height="wrap_content"
-            android:text=" "
-            android:textSize="23sp"
-            android:textColor="@color/ink"
-            android:fontFamily="sans-serif-medium"
-            android:gravity="center"
-            android:background="@drawable/card"
-            android:paddingTop="12dp"
-            android:paddingBottom="12dp"
-            android:layout_marginEnd="7dp" />
-    </LinearLayout>
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Didn’t get it? Resend in 0:24"
-        android:textSize="12sp"
-        android:textColor="@color/muted"
-        android:fontFamily="sans-serif"
-        android:layout_marginTop="24dp" />
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Verify &amp; continue"
         android:textSize="14sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <Button
+        android:text="Go to email login"
         android:textColor="@color/ink"
-        android:fontFamily="sans-serif-medium"
-        android:layout_gravity="center"
+        android:textSize="14sp"
         android:gravity="center"
         android:padding="14dp"
-        android:minHeight="48dp"
-        android:background="@drawable/primary"
-        android:layout_marginTop="22dp"
-        android:tag="setup"
+        android:minHeight="54dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/action_primary"
         android:clickable="true"
         android:focusable="true"
-        android:foreground="?android:attr/selectableItemBackground" />
-    <LinearLayout
+        android:tag="login"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:background="@drawable/card"
-        android:padding="16dp"
-        android:layout_marginBottom="14dp"
-        android:layout_marginTop="20dp">
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="♧  Codes expire after 10 minutes. SAHM will never ask for your code."
-            android:textSize="12sp"
-            android:textColor="@color/muted"
-            android:fontFamily="sans-serif" />
-    </LinearLayout>
+        style="@style/SahmAction"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:includeFontPadding="true" />
+    <TextView
+        android:text=""
+        android:textColor="@color/muted"
+        android:textSize="13sp"
+        android:layout_marginTop="16dp"
+        android:accessibilityLiveRegion="polite"
+        android:id="@+id/status_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="12dp"
+        android:lineSpacingExtra="3dp" />
 </LinearLayout>
