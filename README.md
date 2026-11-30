@@ -13,6 +13,7 @@ PHP/MySQL backend, delayed market data and Firebase Cloud Messaging.
 - [Run locally](#run-locally)
 - [PHP backend and API reference](backend/README.md)
 - [Course concepts](docs/COURSE_CONCEPTS.md)
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
 
 ## Features
 
