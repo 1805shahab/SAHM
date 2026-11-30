@@ -21,6 +21,8 @@ Run these from the deployed backend directory:
     C:\xampp\php\php.exe migrate_modern.php
 
 Migrations add fields/tables without dropping existing accounts, trades or profiles.
+See the [existing-database upgrade checklist](../docs/DATABASE_UPGRADES.md) for
+preparation and post-upgrade checks.
 
 ## Configuration
 
