@@ -6,6 +6,14 @@ SAHM is a native Android portfolio and social-investing project for the Pakistan
 Stock Exchange. It combines a dark XML interface with Kotlin navigation, a
 PHP/MySQL backend, delayed market data and Firebase Cloud Messaging.
 
+## Quick links
+
+- [Features](#features)
+- [Project structure](#project-structure)
+- [Run locally](#run-locally)
+- [PHP backend and API reference](backend/README.md)
+- [Course concepts](docs/COURSE_CONCEPTS.md)
+
 ## Features
 
 | Area | What it includes |
