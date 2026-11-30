@@ -16,6 +16,7 @@ PHP/MySQL backend, delayed market data and Firebase Cloud Messaging.
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
 - [Firebase setup checklist](docs/FIREBASE_SETUP.md)
 - [Database upgrades](docs/DATABASE_UPGRADES.md)
+- [Manual testing checklist](docs/MANUAL_TESTING.md)
 - [Contributing](CONTRIBUTING.md)
 
 ## Features
