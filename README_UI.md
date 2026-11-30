@@ -3,6 +3,9 @@
 SAHM uses Kotlin with XML Views. Its dark theme and rounded controls are shared
 across the screen layouts in app/src/main/res/layout.
 
+All 44 application Kotlin files are together in app/src/main/java/com/example/sahm,
+using the single package com.example.sahm. There are no feature subfolders.
+
 - Containers: LinearLayout, RelativeLayout and RecyclerView.
 - Navigation: Activities and explicit Intents.
 - Lists: RecyclerView adapters with XML rows.

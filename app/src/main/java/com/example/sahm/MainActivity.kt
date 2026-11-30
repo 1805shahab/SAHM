@@ -9,18 +9,6 @@ import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.example.sahm.data.SahmDatabaseHelper
-import com.example.sahm.data.SessionPreferences
-import com.example.sahm.navigation.ScreenLayouts
-import com.example.sahm.navigation.ScreenNavigator
-import com.example.sahm.network.LocalNetworkPermission
-import com.example.sahm.ui.ScreenContentAdapter
-import com.example.sahm.ui.ScreenController
-import com.example.sahm.ui.ScreenControllerFactory
-import com.example.sahm.ui.SafeScreen
-import com.example.sahm.ui.ProfilePhotos
-import com.example.sahm.network.ApiClient
-import com.example.sahm.notifications.PushRegistration
 
 // This Activity owns navigation and lifecycle only. Each feature has its own file.
 class MainActivity : Activity() {

@@ -37,12 +37,12 @@ chart is built from XML candle rows in a horizontal RecyclerView.
     SAHM/
     ├── app/src/main/
     │   ├── java/com/example/sahm/
-    │   │   ├── data/             # SQLite, caches, drafts and pending trades
-    │   │   ├── models/           # Stock and trade models
-    │   │   ├── navigation/       # Screen mapping and Activity/Intent navigation
-    │   │   ├── network/          # Volley, API URL and LAN permissions
-    │   │   ├── notifications/    # FCM registration and message service
-    │   │   └── ui/               # Screen controllers and RecyclerView adapters
+    │   │   ├── MainActivity.kt
+    │   │   ├── ApiClient.kt
+    │   │   ├── SahmDatabaseHelper.kt
+    │   │   ├── ScreenNavigator.kt
+    │   │   ├── SahmMessagingService.kt
+    │   │   └── ...              # All 44 app Kotlin files in this single folder
     │   └── res/                 # XML layouts, icons, shapes, colours and theme
     ├── backend/
     │   ├── auth/                # Registration, login, logout and password changes
@@ -53,6 +53,10 @@ chart is built from XML candle rows in a horizontal RecyclerView.
     │   └── push_worker.php      # Queued FCM delivery
     ├── docs/COURSE_CONCEPTS.md
     └── gradle/                  # Gradle wrapper and version catalogue
+
+All **44 application Kotlin files** are directly in **com.example.sahm**, with
+no feature subfolders. Each class remains in its own file. Android test and unit
+test files stay in their separate source sets.
 
 ## Run locally
 

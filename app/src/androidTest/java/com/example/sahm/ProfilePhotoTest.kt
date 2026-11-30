@@ -12,13 +12,9 @@ import android.widget.Button
 import android.widget.EditText
 import android.widget.ImageView
 import android.widget.LinearLayout
-import com.example.sahm.data.SahmDatabaseHelper
-import com.example.sahm.ui.EditProfileController
-import com.example.sahm.navigation.ScreenLayouts
 import android.util.Base64
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import com.example.sahm.ui.ProfilePhotos
 import org.junit.Assert.*
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -79,7 +75,7 @@ class ProfilePhotoTest {
                 assertEquals("Course Test", form.findViewById<EditText>(R.id.name_input).text.toString())
                 controller.destroy()
                 val market = activity.layoutInflater.inflate(R.layout.screen_markets, null)
-                val marketController = com.example.sahm.ui.MarketController(activity, market, database, "markets")
+                val marketController = com.example.sahm.MarketController(activity, market, database, "markets")
                 marketController.bind()
                 marketController.refresh()
                 assertTrue(market.findViewById<View>(R.id.all_button).isSelected)

@@ -12,7 +12,8 @@
 | Volley / HTTP | Form-encoded requests and JSON responses |
 | PHP APIs and MySQL | Accounts, privacy/ownership, CRUD and portfolio calculations |
 
-Kotlin and PHP are split by feature and use four-space indentation. Layout XML is
+Kotlin classes are separate files in the single com.example.sahm package.
+PHP endpoints remain organized under backend. Both use four-space indentation. Layout XML is
 stored under res/layout. No Compose, ConstraintLayout, FrameLayout, Space, WebView
 or external chart library is used for screen UI.
 
