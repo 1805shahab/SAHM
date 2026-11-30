@@ -14,6 +14,7 @@ PHP/MySQL backend, delayed market data and Firebase Cloud Messaging.
 - [PHP backend and API reference](backend/README.md)
 - [Course concepts](docs/COURSE_CONCEPTS.md)
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
+- [Firebase setup checklist](docs/FIREBASE_SETUP.md)
 - [Contributing](CONTRIBUTING.md)
 
 ## Features
@@ -142,6 +143,9 @@ Activity notifications are queued for registered devices. The worker sends them
 through FCM HTTP v1, retries transient failures and removes unregistered tokens.
 Sign-out removes this installation's registration. Restart the worker after
 restarting the PC or stopping the server.
+
+For a file-by-file setup and delivery check, use the
+[Firebase configuration checklist](docs/FIREBASE_SETUP.md).
 
 ## Market data
 
